@@ -23,10 +23,10 @@ var EnemyTypeDamages: Dictionary = {
 }
 
 var EnemyTypeHealth: Dictionary = {
-	"random": 5,
+	"random": 6,
 	"power": 10,
 	"defense": 10,
-	"boss": 30
+	"boss": 20
 }
 
 var health

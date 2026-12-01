@@ -7,7 +7,7 @@ var Base_Dict = {
 	"Upgrade_Price": TowerPrices.Laser,
 	"Recycle_Price": 150,
 	"Custom_Dict": {
-		"Damage": 8,
+		"Damage": 4,
 		"Range": 60,
 		"Power_Delay": 0.5,
 		"Connection_Limit": 2
@@ -21,7 +21,7 @@ var Thel_1_Dict = {
 	"Upgrade_Price": 400,
 	"Recycle_Price": 200,
 	"Custom_Dict": {
-		"Damage": 13,
+		"Damage": 8,
 		"Range": 80,
 		"Power_Delay": 2,
 		"Connection_Limit": 2
@@ -35,7 +35,7 @@ var Thel_2_Dict = {
 	"Upgrade_Price": 600,
 	"Recycle_Price": 300,
 	"Custom_Dict": {
-		"Damage": 16,
+		"Damage": 10,
 		"Range": 85,
 		"Power_Delay": 2,
 		"Connection_Limit": 2
@@ -49,12 +49,17 @@ var Thel_3_Dict = {
 	"Upgrade_Price": 800,
 	"Recycle_Price": 400,
 	"Custom_Dict": {
-		"Damage": 20,
+		"Damage": 14,
 		"Range": 90,
 		"Power_Delay": 2,
 		"Connection_Limit": 2
 	}
 }
+
+
+# Currently the pulsar is disabled aas of now
+# and the only upgrade available is thel to add balance to the game. In the future pulsar
+# will most likey be added back again
 
 var Pulsar_1_Dict = {
 	"Health": 45,

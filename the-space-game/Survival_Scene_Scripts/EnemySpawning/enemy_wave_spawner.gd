@@ -41,10 +41,10 @@ var wave_elapsed := 0.0
 @export var mob_cap: int
 
 const THEMES = {
-	"swarm":        {"random": 0.8, "power": 0.1, "defense": 0.1},
-	"economy_raid": {"random": 0.3, "power": 0.6, "defense": 0.1},
-	"siege":        {"random": 0.3, "power": 0.1, "defense": 0.6},
-	"mixed":        {"random": 0.4, "power": 0.3, "defense": 0.3},
+	"swarm":        {"boss": 0.0, "random": 0.8, "power": 0.1, "defense": 0.1},
+	"economy_raid": {"boss": 0.0, "random": 0.3, "power": 0.6, "defense": 0.1},
+	"siege":        {"boss": 0.0, "random": 0.3, "power": 0.1, "defense": 0.6},
+	"mixed":        {"boss": 0.0, "random": 0.4, "power": 0.3, "defense": 0.3},
 	"boss": 		{"boss": 0.7, "random": 0.1, "power": 0.1, "defense": 0.1}
 }
 
@@ -53,13 +53,13 @@ const THEME_UNLOCK = {
 	"mixed": 2,
 	"economy_raid": 3,
 	"siege": 4,
+	"boss": 0
 }
 
 
 
 const FORCED_THEMES = {
-	#1: "swarm",
-	1: "boss",
+	1: "swarm",
 	3: "economy_raid",
 	5: "siege",
 
@@ -73,7 +73,8 @@ const FORCED_THEMES = {
 # starting 2.7 - 11.8 for the first and sixth wave respectfully
 const ENEMY_COST = {"random": 1, "power": 2, "defense": 3, "boss": 4}
 
-const ENEMY_UNLOCK = {"random": 1, "power": 3, "defense": 5, "boss": 5}
+# What wave each enemy is unlocked at
+const ENEMY_UNLOCK = {"random": 1, "power": 3, "defense": 4, "boss": 5}
 
 var last_theme := ""
 var last_seen := {}
